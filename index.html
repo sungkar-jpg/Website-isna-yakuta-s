@@ -8,145 +8,132 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="background-grid" aria-hidden="true"></div>
 
-    <div class="background-grid"></div>
+    <svg class="lightning-overlay" viewBox="0 0 1440 900"
+         preserveAspectRatio="none" aria-hidden="true">
 
-    <svg class="lightning-overlay" viewBox="0 0 1440 900" preserveAspectRatio="none">
-
-        <g class="bolt-cyan">
-            <path class="bolt" d="M120 0 L90 130 L145 180 L70 330 L115 390"/>
-            <path class="bolt branch" d="M90 130 L35 190 L70 230"/>
+        <g class="bolt-group bolt-cyan">
+            <path class="bolt" d="M930 -20 L865 85 L920 126 L830 220 L876 258 L752 365 L802 407 L642 550 L690 594 L558 760" />
+            <path class="bolt branch" d="M830 220 L731 216 L690 275 L610 293" />
+            <path class="bolt branch" d="M752 365 L855 348 L909 398 L1015 410" />
+            <path class="bolt branch" d="M642 550 L555 530 L510 580 L432 594" />
         </g>
 
-        <g class="bolt-pink">
-            <path class="bolt" d="M1250 0 L1290 150 L1230 220 L1340 390 L1280 470"/>
-            <path class="bolt branch" d="M1290 150 L1360 190 L1320 250"/>
+        <g class="bolt-group bolt-pink">
+            <path class="bolt" d="M280 -20 L340 83 L292 126 L385 225 L346 270 L470 378 L424 423 L560 552 L510 600 L650 760" />
+            <path class="bolt branch" d="M385 225 L485 217 L528 270 L608 286" />
+            <path class="bolt branch" d="M470 378 L370 360 L318 410 L220 421" />
         </g>
-
     </svg>
 
-    <div class="power-flash"></div>
-    <div class="scanlines"></div>
+    <div class="power-flash" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <main class="container">
 
         <header class="header">
-
-            <a href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/" class="logo">
-                IS<span>//</span>
-            </a>
+            <a
+                href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/"
+                class="logo"
+                aria-label="Kembali ke halaman utama grup"
+            >IS<span>//</span></a>
 
             <div class="header-actions">
 
                 <div class="system-status">
                     <span class="status-dot"></span>
-                    PROFILE PORTAL / ONLINE
+                    <span>PROFILE PORTAL / ONLINE</span>
                 </div>
 
-                <a href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/" class="back-button">
-                    <span>←</span>
-                    BACK TO MAIN PAGE
+                <a
+                    href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/"
+                    class="back-button"
+                >
+                    <span>←</span> BACK TO MAIN PAGE
                 </a>
 
             </div>
-
         </header>
 
         <section class="profile-header">
 
             <p class="eyebrow">
-                PERSONAL DOCUMENTS <span>/</span> 2026
+                <span>◆</span> PERSONAL DOCUMENTS / 2026
             </p>
 
-            <h1>
-                ISNA YAKUTA
-                <span>SUNGKAR.</span>
-            </h1>
+            <h1>ISNA YAKUTA <span>SUNGKAR.</span></h1>
 
             <p class="description">
-                Welcome to my personal page.
-                Access my profile and documents below.
+                Welcome to my personal page. Access my profile and documents below.
             </p>
 
             <div class="profile-meta">
-
-                <div>
-                    <i></i>
-                    <span>DOCUMENT ACCESS</span>
-                </div>
-
-                <div>
-                    <i></i>
-                    <span>3 FILES AVAILABLE</span>
-                </div>
-
+                <span><i></i> DOCUMENT ACCESS</span>
+                <span>3 FILES AVAILABLE</span>
             </div>
 
         </section>
 
-        <section class="documents">
+        <section class="documents" aria-labelledby="documents-title">
 
             <div class="section-heading">
 
                 <div>
                     <p class="section-kicker">01 / SELECT A FILE</p>
-                    <h2>DOCUMENT <span>ARCHIVE</span></h2>
+                    <h2 id="documents-title">DOCUMENT <span>ARCHIVE</span></h2>
                 </div>
 
                 <span class="archive-id">IS-2026</span>
 
             </div>
 
-            <nav class="menu">
+            <nav class="menu" aria-label="Personal documents">
 
-                <a href="https://1drv.ms/w/c/74DB7756AA0DBF94/IQD02MIshS5gRYkgvhLW1W3KAeS2bIjxTZ6qHnkn_aD93A8?e=XqkG0c"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="menu-button">
-
+                <a
+                    href="https://1drv.ms/w/c/74DB7756AA0DBF94/IQD02MIshS5gRYkgvhLW1W3KAeS2bIjxTZ6qHnkn_aD93A8?e=XqkG0c"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
                     <span class="number">01</span>
                     <span class="button-text">SURAT LAMARAN PEKERJAAN</span>
                     <span class="file-type">DOC</span>
                     <span class="arrow">↗</span>
-
                 </a>
 
-                <a href="https://sungkar-jpg.github.io/Cv-isna-yakuta-sungkar/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="menu-button">
-
+                <a
+                    href="https://sungkar-jpg.github.io/Cv-isna-yakuta-sungkar/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
                     <span class="number">02</span>
                     <span class="button-text">CV WEBSITE</span>
                     <span class="file-type">WEB</span>
                     <span class="arrow">↗</span>
-
                 </a>
 
-                <a href="https://canva.link/k55aayg120rgqru"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="menu-button">
-
+                <a
+                    href="https://canva.link/k55aayg120rgqru"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
                     <span class="number">03</span>
                     <span class="button-text">CV PPT</span>
                     <span class="file-type">PPT</span>
                     <span class="arrow">↗</span>
-
                 </a>
 
             </nav>
-
         </section>
 
         <footer class="footer">
-
             <p>© 2026 ISNA YAKUTA SUNGKAR</p>
-            <p>PERSONAL PAGE <span>•</span> ALL RIGHTS RESERVED</p>
-
+            <p>PERSONAL PAGE <span>◆</span> ALL RIGHTS RESERVED</p>
         </footer>
 
     </main>
-
 </body>
 </html>
